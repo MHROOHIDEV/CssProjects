@@ -1,25 +1,25 @@
 body{
-    margin: 0;
-    background-color: rgb(230, 230, 230);
+    margin: 1em;
 }
 .maindiv{
     margin-top: 0.5em;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
 }
 .divs{
+    display: flex;
+    justify-content: center;
+    width: 12em;
+    height: 100%;
     margin-bottom: 1em;
-    border-style: solid;
     padding: 0.7em;
     border-radius: 0.5em;
-    border-width: 0.1em;
-    border-color: rgb(0, 143, 12);
-    background-color: white;
+    background-color: rgb(0, 208, 56);
 }
 .divs a{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    box-sizing: border-box;
+    padding: 1em;
     text-decoration: none;
-    color: blue;
     font-size: x-large;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: bold;
 }
