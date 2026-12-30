@@ -1,0 +1,59 @@
+body {
+    background-color: lightgray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ccontainer {
+    background-color: white;
+    width: 35em;
+    height: 34em;
+    margin: auto;
+    margin-top: 7em;
+    box-sizing: border-box;
+    border-style: none;
+    border-radius: 0.3em;
+}
+.logo {
+    text-align: center;
+    padding: 3em 0 0.5em 0;
+}
+.logo img {
+    width: 13em;
+    border: 0.2em none rgb(181, 181, 181);
+    border-radius: 1000em;
+    border-style: dashed;
+}
+.p1{
+    font-size: 1.5em;
+    width: 12.31em;
+    height: 2em;
+    margin: auto;
+}
+.p1 p{
+    color: rgb(43, 43, 43);
+    box-sizing: border-box;
+    padding-bottom: 0.3em;
+    border-bottom-style: solid;
+    border-bottom-width: 0.3em;
+    border-bottom-color: rgb(255, 200, 0);
+}
+.p2{
+    text-align: center;
+}
+.p2 p{
+    font-weight: bold;
+    font-size: 1.1em;
+    color: rgb(141, 141, 141);
+}
+.footer{
+    margin-top: 1.7em;
+    background-color: rgb(187, 187, 187);
+    text-align: center;
+    width: 35em;
+    height: 5em;
+}
+.footer img{
+    box-sizing: border-box;
+    margin: 1em;
+    width: 3.3em;
+    height: 3.3em;
+}
