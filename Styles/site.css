@@ -1,3 +1,25 @@
-/* body{
+body{
     margin: 0;
-} */
+    background-color: rgb(230, 230, 230);
+}
+.maindiv{
+    margin-top: 0.5em;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.divs{
+    margin-bottom: 1em;
+    border-style: solid;
+    padding: 0.7em;
+    border-radius: 0.5em;
+    border-width: 0.1em;
+    border-color: rgb(0, 143, 12);
+    background-color: white;
+}
+.divs a{
+    text-decoration: none;
+    color: blue;
+    font-size: x-large;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
